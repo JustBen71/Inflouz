@@ -1,0 +1,4 @@
+# Événements dynamiques de la simulation
+Un `EventDefinition` décrit conditions (état des objets, calendrier, relations, fatigue), probabilité, cooldown, seed, choix, coûts en USD et conséquences. Les événements deviennent parfois **graines de contenu**, sans être déclenchés automatiquement pour générer des vues.
+Exemple frigo en panne : usure + ancienneté, choix réparation, remplacement, aide PNJ ou immobilisme ; conséquences aliments perdus, coût, temps. Le joueur **peut** tourner un vlog galère ou tutoriel s'il sait réparer, mais filmer ne répare pas l'appareil.
+Autres idées : panne PC, colis endommagé, visite surprise, panne de courant, invitation, embouteillage, restaurant fermé, rupture de stock. Tirage reproductible avec seed pour tests ; fréquence crédible, pas cinq pannes par jour.
