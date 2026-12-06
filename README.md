@@ -32,6 +32,10 @@ Privilégier **la composition plutôt que l'héritage profond**, les dépendance
 
 📖 [Spécification complète de l'architecture Unity](Docs/UNITY_ARCHITECTURE.md)
 
+## Bibliothèques d'assets gratuites pour prototyper
+
+- [Guide de téléchargement des bibliothèques et packs gratuits](Docs/PROTOTYPING_ASSET_LIBRARIES.md) : Kenney, Quaternius, packlist P0/P1/P2, liens officiels, licences et protocole d'import dans Unity. **Aucun achat nécessaire pour le Sprint Gaming.**
+
 ## Ordres de mission
 
 Le développement est organisé par sprints exécutables. **Sprint 01 : assets gratuits, première chambre et boucle jouable Gaming**, sans achat de pack payant.
