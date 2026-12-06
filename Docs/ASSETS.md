@@ -13,3 +13,7 @@
 Liens : https://assetstore.unity.com/ · https://quaternius.com/ · https://kenney.nl/assets · https://www.mixamo.com/ · https://www.fab.com/ .
 **Budget réel assets : objectif 100 EUR**, distinct de l'économie du jeu qui sera intégralement **USD ($)**.
 Ne pas redistribuer de fichiers 3D payants dans le Git public. Vérifier licence individuelle, prix TTC, taxes, soldes et droit d'exploitation commerciale **avant achat**. Aucun pack testé ensemble dans Unity.
+
+## Bibliothèques pour le prototype gratuit
+
+Voir [PROTOTYPING_ASSET_LIBRARIES.md](PROTOTYPING_ASSET_LIBRARIES.md) pour les **packs précis P0/P1/P2**, liens officiels, licences, étapes d'import Unity et alternatives sans achat. Le Sprint 01 reste focalisé sur Gaming.
