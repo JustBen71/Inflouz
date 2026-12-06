@@ -2,6 +2,8 @@
 
 **Version :** 2026-12-06. **Objectif :** disposer d'une sélection précise, gratuite, légère et adaptée à la **vertical slice Gaming**. Cette liste recense des **sources** à télécharger manuellement, pas des fichiers importés ou possédés. Budget de ressources du sprint **0 € / $0**. La monnaie **dans le jeu** reste **USD ($)**.
 
+> **Téléchargement réellement gratuit (0 €) :** sur **Kenney**, cliquer `Download`, puis **Continue without donating...** (don facultatif ; ne pas choisir `Get All-in-1 bundle`). Sur **Quaternius**, choisir **Just give me the Download** / `Download` de la version gratuite ; les offres `Source`, `Member Rewards` et Patreon sont payantes ou optionnelles. Pour le Sprint 01, **aucun pack Unity Asset Store n'est nécessaire** : le PC est assemblé à partir de primitives Unity gratuites. Si le téléchargement gratuit n'est pas proposé, ne rien payer et utiliser des primitives de remplacement. Vérifier la licence fournie dans l'archive.
+
 ## Bibliothèques de référence
 
 | Bibliothèque | Catalogue officiel | Usage pour Inflouz | Licence / précaution |
@@ -35,7 +37,7 @@
 
 ### Priorité P2 : alternatives spécifiques au matériel informatique
 
-Ces deux packs gratuits sont vérifiés sur l'Asset Store. **Choisir un seul pack maximum** pour éviter des incohérences artistiques. Ils ne sont pas nécessaires : le PC peut être créé en primitives Unity.
+Ces exemples sont **non nécessaires** et leur gratuité ou disponibilité peut changer. **Ne pas les télécharger pour le Sprint 01**. Si exploration ultérieure, choisir un seul pack maximum pour éviter des incohérences artistiques. Ils ne sont pas nécessaires : le PC peut être créé en primitives Unity.
 
 | Pack | Lien | Contenu / limite |
 |---|---|---|
