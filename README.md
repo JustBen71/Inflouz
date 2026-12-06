@@ -24,6 +24,23 @@ H -->|Stagner ou perdre| I[Identifier les causes, expérimenter]
 I --> A
 ```
 
+## Architecture de développement
+
+**Unity 6.3 LTS · C# · URP · Modular Monolith + Clean Architecture simplifiée.** Dossiers par fonctionnalité (`ContentCreation`, `Audience`, `Economy`, `Character`, etc.) avec domaine C# pur sans `UnityEngine`, use cases pour les actions du joueur, ScriptableObjects pour les définitions de gameplay, MonoBehaviours pour scène/animations/interactions et UI Toolkit pour les interfaces. L'économie est stockée en **cents USD entiers** ; le temps simulé et la génération aléatoire seedée sont indépendants du framerate.
+
+Privilégier **la composition plutôt que l'héritage profond**, les dépendances explicites au bootstrap, et des événements métier pour notifier des opérations déjà validées. Éviter les `GameManager` monolithiques, Singletons omniprésents et règles de simulation dans `Update()`. Tests EditMode de logique, PlayMode pour la scène.
+
+📖 [Spécification complète de l'architecture Unity](Docs/UNITY_ARCHITECTURE.md)
+
+## Ordres de mission
+
+Le développement est organisé par sprints exécutables. **Sprint 01 : assets gratuits, première chambre et boucle jouable Gaming**, sans achat de pack payant.
+
+- [Index des ordres de mission](Ordres_de_mission/README.md)
+- [Sprint 01 — ressources gratuites précises et première scène Gaming](Ordres_de_mission/SPRINT_01_GAMING_PROTOTYPE.md)
+
+Les missions publiées sont **à réaliser** : aucune ressource téléchargée, scène Unity créée ou test exécuté n'est supposé accompli.
+
 ## Documentation
 
 | Sujet | Fichier |
@@ -37,7 +54,7 @@ I --> A
 | Événements dynamiques | [Dynamic events](Docs/DYNAMIC_EVENTS.md) |
 | Progression et automatisation | [Incremental system](Docs/INCREMENTAL_SYSTEM.md) |
 | Ressources, prix et licences | [Assets](Docs/ASSETS.md) |
-| Architecture Unity | [Technical design](Docs/TECHNICAL_DESIGN.md) |
+| Architecture Unity | [Architecture de développement](Docs/UNITY_ARCHITECTURE.md) et [Technical design](Docs/TECHNICAL_DESIGN.md) |
 | Premier prototype | [Roadmap](Docs/ROADMAP.md) |
 | Historique | [Changelog](Docs/CHANGELOG.md) |
 
