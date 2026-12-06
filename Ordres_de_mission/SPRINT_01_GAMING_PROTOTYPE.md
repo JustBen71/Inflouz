@@ -21,6 +21,8 @@ Monde ouvert, magasins, romance, véritables mini-jeux enregistrés en vidéo, v
 
 **Catalogue de référence et procédure d'import : [Bibliothèques d'assets gratuites](../Docs/PROTOTYPING_ASSET_LIBRARIES.md).** Cette page ajoute les bibliothèques Kenney / Quaternius, packs recommandés P0, ajouts P1 et ordinateurs P2 optionnels ; la liste ci-dessous définit le strict nécessaire.
 
+> **Téléchargement réellement gratuit (0 €) :** sur **Kenney**, cliquer `Download`, puis **Continue without donating...** (don facultatif ; ne pas choisir `Get All-in-1 bundle`). Sur **Quaternius**, choisir **Just give me the Download** / `Download` de la version gratuite ; les offres `Source`, `Member Rewards` et Patreon sont payantes ou optionnelles. Pour le Sprint 01, **aucun pack Unity Asset Store n'est nécessaire** : le PC est assemblé à partir de primitives Unity gratuites. Si le téléchargement gratuit n'est pas proposé, ne rien payer et utiliser des primitives de remplacement. Vérifier la licence fournie dans l'archive.
+
 ## 1. Téléchargements gratuits et vérifiés
 
 Télécharger les packs **sur leur page officielle**, conserver la licence avec le fichier téléchargé et n'importer que les ressources utiles. Les modèles Quaternius sont gratuits pour les projets commerciaux, mais il faut lire la licence actuelle (QAL / conditions du pack) : ne pas redistribuer les modèles bruts comme un pack. Les éléments Kenney ci-dessous sont **CC0**.
@@ -35,7 +37,7 @@ Télécharger les packs **sur leur page officielle**, conserver la licence avec 
 | Optionnel utile | **Kenney — Interface Sounds** | https://kenney.nl/assets/interface-sounds | Gratuit, CC0 | Clics de menus et retours de validation. |
 | Optionnel utile | **Kenney — Prototype Kit** | https://kenney.nl/assets/prototype-kit | Gratuit, CC0 | Substituts pour éléments de blocage/volumes si nécessaire. |
 
-### Poste informatique : solution garantie sans achat
+### Poste informatique : solution obligatoire sans achat
 **Ne pas supposer que le Furniture Kit contient une tour PC, un clavier, un écran ou une souris précis.** Pour éviter tout blocage, construire des placeholders à l'aide de primitives Unity (`Cube`, `Cylinder`, `Plane`) et de matériaux URP unis : écran, clavier, souris, tour PC, bureau et chaise si manquants. Cette solution vaut **$0** et peut ensuite être remplacée par des packs payants sans modifier les interfaces de gameplay.
 
 ### Installation Unity
