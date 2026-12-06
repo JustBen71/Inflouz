@@ -19,6 +19,8 @@ Monde ouvert, magasins, romance, véritables mini-jeux enregistrés en vidéo, v
 
 **Décision essentielle :** le « tournage » et le « montage » du sprint sont des **interfaces interactives et des séquences simulées**, pas un enregistreur vidéo ni un logiciel de montage réel. L'écran d'ordinateur peut montrer une interface sans reproduire une vidéo rendue.
 
+**Catalogue de référence et procédure d'import : [Bibliothèques d'assets gratuites](../Docs/PROTOTYPING_ASSET_LIBRARIES.md).** Cette page ajoute les bibliothèques Kenney / Quaternius, packs recommandés P0, ajouts P1 et ordinateurs P2 optionnels ; la liste ci-dessous définit le strict nécessaire.
+
 ## 1. Téléchargements gratuits et vérifiés
 
 Télécharger les packs **sur leur page officielle**, conserver la licence avec le fichier téléchargé et n'importer que les ressources utiles. Les modèles Quaternius sont gratuits pour les projets commerciaux, mais il faut lire la licence actuelle (QAL / conditions du pack) : ne pas redistribuer les modèles bruts comme un pack. Les éléments Kenney ci-dessous sont **CC0**.
