@@ -1,0 +1,4 @@
+# Réputation et crédibilité
+Axes **séparés** : notoriété, confiance, compétence, affinité par cohorte, fiabilité professionnelle, relations avec PNJ, satisfaction de communauté. Une polémique peut augmenter temporairement vues tout en dégradant crédibilité et sponsors.
+Critiquer un produit, restaurant, commerce ou influenceur : vérifier observations et preuves, accepter la nuance, distinguer opinion et fait. Une enquête doit réunir indices indépendants et une possibilité de réponse. Accusations inexactes, manipulation et conflits d'intérêts peuvent provoquer rectification, recul des fans, perte de partenariats. Ciblage répété d'un PNJ = risque de harcèlement avec conséquences ; les critiques justes ne doivent pas être punies par principe.
+L'honnêteté des titres et miniatures influence le lien entre CTR et satisfaction. Une erreur reconnue peut restaurer lentement la confiance.
